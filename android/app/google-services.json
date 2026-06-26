@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "931310620648",
+    "project_id": "auction-hub-97b09",
+    "storage_bucket": "auction-hub-97b09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:931310620648:android:ce033b7684f6cc05fc1e5d",
+        "android_client_info": {
+          "package_name": "com.example.semester_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQtn3xyKBTI5StfL_bPxWhrlNjFvvuNBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
